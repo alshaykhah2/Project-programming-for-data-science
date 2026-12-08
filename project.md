@@ -22,8 +22,7 @@ This notebook investigates the association between weekly study time and final g
 > **Among Portuguese secondary school students, what is the association between weekly study time (`studytime`) and final grade (`G3`), and is this association also found within groups defined by school (`school`), prior failures (`failures`), absences (`absences`), and aspiration for higher education (`higher`)?**
 
 ### 1.3 Scope
-- **Design:** descriptive and correlational (no causal claims).
-- **Variables used:** 6 columns (studytime, G3, school, failures, absences, higher).
+- **Design:** descriptive and correlational.
 
 ### 1.4 Data dictionary (columns used)
 
