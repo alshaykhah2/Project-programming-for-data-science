@@ -471,7 +471,7 @@ for col in ["school", "higher", "studytime", "failures"]:
 print(original['G3'].between(0, 20).all())
 print(original['studytime'].isin([1,2,3,4]).all())
 print(original['school'].isin(['GP','MS']).all())
-print(original['failures'].between(0,4).all())
+print(original['failures'].between(0,3).all())
 print((original['absences'] >= 0).all())
 print(original['higher'].isin(['yes','no']).all())
 ```
